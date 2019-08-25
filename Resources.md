@@ -4,4 +4,10 @@ Click [here](https://github.com/Rithesh17/DDS-Query-Optimisation-Algorithms/blob
 A brief but really good paper on collection of nature-inspired algorithms: https://github.com/Rithesh17/DDS-Query-Optimisation-Algorithms/blob/master/Resources/Xin-She_Yang_Auth._Nature-Inspired_Optimization_Algorithms.pdf
 ### Ant Colony Optimisation
 - Video lecture on brief introduction to ACO: https://www.youtube.com/watch?v=xpyKmjJuqhk  
-- Pattern Learning Based Parallel Ant Colony Optimization (the parent paper of the paper being referenced): https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=8367313
+- Pattern Learning Based Parallel Ant Colony Optimization (the parent paper of the paper being referenced): https://ieeexplore.ieee.org/document/8367313
+### Genetic Algorithm
+- Distributed Database Query Based on Improved Genetic Algorithm: https://ieeexplore.ieee.org/document/7726181
+### Evolutionary Algorithm
+- Multi-query Optimization in Federated Databases Using Evolutionary Algorithm: https://ieeexplore.ieee.org/document/7424406
+### Parallel Genetic Algorithm with Max-Min Ant System
+- Query Optimization of Distributed Database Based on Parallel Genetic Algorithm and Max-Min Ant System: https://ieeexplore.ieee.org/document/7469203
