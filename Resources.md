@@ -6,8 +6,10 @@ A brief but really good paper on collection of nature-inspired algorithms: https
 - Video lecture on brief introduction to ACO: https://www.youtube.com/watch?v=xpyKmjJuqhk  
 - Pattern Learning Based Parallel Ant Colony Optimization (the parent paper of the paper being referenced): https://ieeexplore.ieee.org/document/8367313
 ### Genetic Algorithm
+- A simple and good walk-through of Genetic Algorithms: https://www.obitko.com/tutorials/genetic-algorithms/
 - Distributed Database Query Based on Improved Genetic Algorithm: https://ieeexplore.ieee.org/document/7726181
 ### Evolutionary Algorithm
+In fact, Genetic Algorithm is a type of Evolutionary Algorithm, so read the below paper to get to know the type of Evolutionary Algorithm they are using.
 - Multi-query Optimization in Federated Databases Using Evolutionary Algorithm: https://ieeexplore.ieee.org/document/7424406
 ### Parallel Genetic Algorithm with Max-Min Ant System
 - Query Optimization of Distributed Database Based on Parallel Genetic Algorithm and Max-Min Ant System: https://ieeexplore.ieee.org/document/7469203
